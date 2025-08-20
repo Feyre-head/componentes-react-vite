@@ -1,0 +1,48 @@
+#app-root {
+  display: grid;
+  overflow: hidden; /* impede scroll do body */
+}
+
+html, body, #app-root { height: 100%; }
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {    
+  margin: 0;  
+  place-items: center;
+
+}
+
+.header{
+  background: #000;
+  margin-top: 0;
+  width: 100vw;
+  height: 60px;
+}
+
+.container{
+  display: flex;
+  height: fit-content;
+  background: #ad7f7f;
+  justify-content: center;
+}
+
+.leftPanel{
+  background: #000;
+  width: 500px;
+  height: 500px;
+  margin: 5px;
+
+}
+
+.rightPanel{
+  border: 3px solid black;
+  margin: 5px;
+  width: 500px;
+  height: 500px;
+}
+
