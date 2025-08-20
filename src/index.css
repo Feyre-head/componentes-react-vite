@@ -1,0 +1,29 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;  
+  place-items: center;
+  width: 100vw;
+  height: 100vh;
+}
+
+.header{
+  background: #000;
+  margin-top: 0;
+  width: 100vw;
+  height: 60px;
+}
+
+.leftPanel{
+  background: #000;
+  width: 100px;
+  height: 100px;
+  margin: 5px;
+
+}
+
